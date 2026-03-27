@@ -26,5 +26,9 @@ This project analyzes global video game sales data to identify trends, regional 
 - Genre preferences differ across regions
 
 ## Files Included
+
+## Dashboard Preview
+
+![Dashboard](dashboard.png)
 - Power BI dashboard (.pbix)
 - Dashboard screenshot (dashboard.png)
